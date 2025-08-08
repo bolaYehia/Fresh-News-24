@@ -1,0 +1,35 @@
+nav a {
+    display: inline-block;
+    color: #ffff;
+    text-decoration: none;
+    cursor: pointer;
+
+}
+nav ul li {
+    padding: 12px;
+}
+aside li  {
+    height: 100%;
+    width: 100%;
+}
+a.active {
+    color: #ffff;
+    text-decoration: none;
+    background-color: #BB2D3B;
+    font-weight: 700;
+    width: 100%;
+}
+nav ul a {
+    padding: 8px;
+    border-radius: 5px;
+}
+
+main {
+    margin-top: 90px;
+   
+}
+.card img {
+    height: 300px;
+    
+    object-fit: cover;
+}
