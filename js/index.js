@@ -6,7 +6,9 @@ var links = document.querySelectorAll("ul a")
 var currentCategory;
 //~ function
  async function getNews(category){
-var response = await fetch(`https://newsapi.org/v2/top-headlines?country=us&category=${category}&apiKey=13a79692cacc49b1bedeb15309f4d893
+        const proxy = "https://cors-anywhere.herokuapp.com/";
+
+var response = await fetch(`${proxy}https://newsapi.org/v2/top-headlines?country=us&category=${category}&apiKey=13a79692cacc49b1bedeb15309f4d893
     `)
     var data = await response.json()
     console.log(data);
